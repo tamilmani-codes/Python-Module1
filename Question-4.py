@@ -1,9 +1,8 @@
-a = True
-b = True
-c = 6
-d = 9
+a = int(input("Enter real part: "))
+b = int(input("Enter imaginary part: "))
 
-print(f"a is {a}")
-print(f"b is {b}")
-print(f"c: {c}")
-print(f"d: {d}")
+x = complex(a, b)
+
+print("Complex number:", x)
+print("Real part:", x.real)
+print("Imaginary part:", x.imag)

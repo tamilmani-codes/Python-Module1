@@ -1,9 +1,9 @@
-P = float(input())
-T = float(input())
-SI = float(input())
+a = 0 == True
+b = False == False
+c = True + True
+d = False + 9
 
-# SI = P * R * T / 100
-
-R = (SI * 100) / (P * T)
-
-print(f"Rate of Interest :{R : .2f}")
+print("a is", a)
+print("b is", b)
+print("c:", c)
+print("d:", d)
